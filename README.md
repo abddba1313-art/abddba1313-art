@@ -11,4 +11,10 @@ Running Qwen4-35B-A3B (35B total, 3B active, 256 experts) on a **single RX 7900 
 
 Measurements and patches go upstream to [Niko1221/Strata](https://github.com/Niko1221/Strata) as issues and PRs — engine-side findings (elastic-KV expert-prefix cliff, packed-S8 fallback, hipBLASLt runtime) are reported there with the source lines.
 
+Also here:
+
+- **[llm-digest-fidelity](https://github.com/abddba1313-art/llm-digest-fidelity)** — measurements on LLM-based context compression (4 findings; harness now bundled in longctx-proxy)
+- **[longctx-suite](https://github.com/abddba1313-art/longctx-suite)** — legacy v2.9 snapshot; superseded by longctx-proxy
+- **[awesome-local-llm](https://github.com/abddba1313-art/awesome-local-llm)** · **[awesome-context-engineering](https://github.com/abddba1313-art/awesome-context-engineering)** — curated lists
+
 <sub>中文：在单张 RX 7900 XT 上跑 Qwen4-35B-A3B 的全部实测记录，含每一处踩坑与回滚。</sub>
